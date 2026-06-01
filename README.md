@@ -11,14 +11,7 @@ Start with identity. There is no universal well ID. A single horizontal well mig
 
 Time introduces another layer of inconsistency. Consider the spud date. The drilling contractor may log the date they first moved the rig onto location. The operator's report might list the day the bit hit surface. In WITSML files, the same well could show a `spudDate` tied to the start of intermediate casing. Regulatory filings, often submitted weeks later, may use the permit date instead. A completion engineer looking at fiber data might interpret "start of well" as the beginning of stage pumping. In one North Dakota dataset, the spud date differed by as much as 19 days depending on the source. This breaks longitudinal modeling---especially when trying to align production with drilling and completions activity.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
